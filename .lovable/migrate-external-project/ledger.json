@@ -1,0 +1,33 @@
+{
+  "source": "uploaded static HTML",
+  "capabilities": [
+    {
+      "capability": "Hebrew RTL content and original styling",
+      "source": "Family-Roots-v6.html",
+      "outcome": "preserve unchanged",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Six embedded photographs",
+      "source": "Family-Roots-v6.html",
+      "outcome": "preserve unchanged",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Anchor navigation and expandable documents",
+      "source": "Family-Roots-v6.html",
+      "outcome": "preserve unchanged",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Browser printing",
+      "source": "Family-Roots-v6.html",
+      "outcome": "preserve unchanged",
+      "status": "verified",
+      "next_action": null
+    }
+  ]
+}

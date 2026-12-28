@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Document delivery
+- Keep the supplied family-history HTML as a verbatim source document and serve it directly from the home route, preserving its native layout, embedded images, anchors and print behavior without React or global CSS altering it.
