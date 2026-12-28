@@ -30,4 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Document delivery
-- Keep the supplied family-history HTML as a verbatim source document and serve it directly from the home route, preserving its native layout, embedded images, anchors and print behavior without React or global CSS altering it.
+- Keep src/content/family-roots.html verbatim as the provenance source; generate the redesigned standalone home document with scripts/build-family-site.py so React/global CSS cannot alter its native interactions.
+- The family site uses only facts and images from the supplied document; retain source qualifications and conflicting dates rather than presenting research hypotheses as verified relationships.
